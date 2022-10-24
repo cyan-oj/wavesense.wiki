@@ -6,9 +6,9 @@
 
 ## Day 2
 - Finish auth & set up playlists **-May**
-- Build basic audio visualizer, test that audio given to the app can be used by basic visualizer element
-- ablity to fetch single video from youtube and play in page
-- Ensure backend information displays to frontend for styling
+- Build basic audio visualizer, test that audio given to the app can be used by basic visualizer element **-Kat**
+- ablity to fetch single video from youtube and play in page **-Brian**
+- Ensure backend information displays to frontend for styling **-Will**
 
 ## Day 3
 - Finalize user & playlist models **-May**
